@@ -1,0 +1,5 @@
+*.bsdf180
+*.csv
+!examples/*.csv
+__pycache__/
+*.pyc
